@@ -2,6 +2,7 @@ const sections = [
     {
         header: "PROJECTS:",
         elements: [
+            { text: "Flappy Bird",               link: "https://www.umittadelen.net/flappy-bird/"},
             { text: "9Slicing Viewer",           link: "https://www.umittadelen.net/9Slicer/" },
             { text: "Unity Maze Game",           link: "https://github.com/umittadelen/UnityMazeGame/releases" },
             { text: "Xaero's Portal Locater",    link: "https://github.com/umittadelen/xaerosportallocater"},
